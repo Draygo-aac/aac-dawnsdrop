@@ -49,7 +49,7 @@ function LoadFile()
 
 	local uid = api.Unit:GetUnitId("player")
 	local myname = api.Unit:GetUnitNameById(uid)
-	local file = "dawnsdrop\\data\\" .. myname .. ".lua"
+	local file = "dawnsdrop\\.data\\" .. myname .. ".lua"
 	return api.File:Read(file)
 
 end
@@ -66,7 +66,7 @@ function SaveData(settings)
 
 	local uid = api.Unit:GetUnitId("player")
 	local myname = api.Unit:GetUnitNameById(uid)
-	api.File:Write("dawnsdrop\\data\\" .. myname .. ".lua", settings)
+	api.File:Write("dawnsdrop\\.data\\" .. myname .. ".lua", settings)
 end
 
 local charsettings = LoadData()

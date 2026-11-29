@@ -11,7 +11,7 @@ local dawnsdrop_addon = {
   name = "Dawnsdrop Check",
   author = "Delarme",
   desc = "Checks if you have dawnsdrop equipped",
-  version = "1.5.0.3"
+  version = "1.5.0.4"
 }
 
 local defaultX = 330
@@ -189,7 +189,7 @@ end
 
 local function LoadFile()
 
-	local file = "dawnsdrop\\data\\_global.lua"
+	local file = "dawnsdrop\\.data\\_global.lua"
 	return api.File:Read(file)
 
 end
@@ -204,7 +204,7 @@ local function LoadData()
 end
 
 local function SaveData(settings)
-	api.File:Write("dawnsdrop\\data\\_global.lua", settings)
+	api.File:Write("dawnsdrop\\.data\\_global.lua", settings)
 end
 
 local function UpdatePos(x, y)
